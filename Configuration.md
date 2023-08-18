@@ -4,11 +4,11 @@ The default configuration file looks like this:
 ```
 [------------- Program Options -------------]
 all of these options only accept = 'true' or 'false' 
-	 If you think you messed up the configuration file, just delete it and re-run the program 
-	 it will generate a new one with default values. 
+If you think you messed up the configuration file, just delete it and re-run the program 
+it will generate a new one with default values. 
 	 
-	 You can view my source code at 
-	 https://github.com/EthanPilz/UW-Odegaard-Paging-Automator
+You can view my source code at 
+https://github.com/EthanPilz/UW-Odegaard-Paging-Automator
 
 [Cell Borders]
 borders = true
