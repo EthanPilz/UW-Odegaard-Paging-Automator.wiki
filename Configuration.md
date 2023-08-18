@@ -17,7 +17,7 @@ borders = true
 resize_requestnotes = true
 
 [Automatically print]
-print = false
+print = true
 
 [Start at downloads folder for spreadsheet file select]
 downloads_start = true
