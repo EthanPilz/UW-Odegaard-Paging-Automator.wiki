@@ -25,3 +25,8 @@ downloads_start = true
 [Output new file to downloads folder]
 output_to_downloads = true
 ```
+
+## Cell Borders (default: true)
+Setting this to true places borders on all 4 sides of every cell to increase readability of the sheet.
+![image](https://github.com/EthanPilz/UW-Odegaard-Paging-Automator/assets/5855600/2f66c089-4e86-4118-995b-3436b7d23bc7)
+
